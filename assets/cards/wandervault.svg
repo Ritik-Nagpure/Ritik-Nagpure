@@ -1,0 +1,22 @@
+<svg width="380" height="292" viewBox="0 0 380 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="380" height="292" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="0" y="20" width="4" height="52" rx="2" fill="#38BDF8"/>
+  <text x="22" y="36" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">02 · 3D PHOTO VIEWER</text>
+  <text x="22" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800">WanderVault</text>
+  <rect x="278" y="26" width="80" height="24" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="318" y="42" text-anchor="middle" fill="#BAE6FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">LIVE · 3D UI</text>
+  <line x1="22" y1="80" x2="358" y2="80" stroke="#1E293B" stroke-width="1"/>
+  <g fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    <text x="22" y="102">WanderVault - A comprehensive travel app</text>
+    <text x="22" y="120">combining intelligent trip planning with a</text>
+    <text x="22" y="138">location-based memory vault. Plan your</text>
+    <text x="22" y="156">journeys, discover destinations through</text>
+    <text x="22" y="174">community guides, and store travel photos</text>
+    <text x="22" y="192">on an interactive global map. Share your</text>
+    <text x="22" y="210">adventures and explore the world through</text>
+    <text x="22" y="228">fellow travelers' eyes.</text>
+  </g>
+  <line x1="22" y1="242" x2="358" y2="242" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="268" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">geotrace</text>
+  <text x="358" y="268" text-anchor="end" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">View Repo →</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="380" height="292" viewBox="0 0 380 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="380" height="292" rx="14" fill="#0F172A" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="0" y="20" width="4" height="52" rx="2" fill="#FB7185"/>
+  <text x="22" y="36" fill="#FDA4AF" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">05 · REALTIME COMMS</text>
+  <text x="22" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800">Svara</text>
+  <rect x="278" y="26" width="80" height="24" rx="6" fill="#1E293B" stroke="#FB7185" stroke-opacity="0.4"/>
+  <text x="318" y="42" text-anchor="middle" fill="#FECDD3" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="700">WEBRTC · HD</text>
+  <line x1="22" y1="80" x2="358" y2="80" stroke="#1E293B" stroke-width="1"/>
+  <g fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">
+    <text x="22" y="102">Svara is a modern WebRTC-based real-time</text>
+    <text x="22" y="120">communication application designed for</text>
+    <text x="22" y="138">seamless voice and video calling. The name</text>
+    <text x="22" y="156">"Svara" draws inspiration from Sanskrit,</text>
+    <text x="22" y="174">meaning "voice" or "tone," reflecting the</text>
+    <text x="22" y="192">app's core purpose of connecting people</text>
+    <text x="22" y="210">through crystal-clear audio and video</text>
+    <text x="22" y="228">communication.</text>
+  </g>
+  <line x1="22" y1="242" x2="358" y2="242" stroke="#1E293B" stroke-width="1"/>
+  <text x="22" y="268" fill="#FDA4AF" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">svara + svara-api</text>
+  <text x="358" y="268" text-anchor="end" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">View Repo →</text>
+</svg>
