@@ -35,20 +35,19 @@
 
 <br /><br />
 
-<table align="center">
-  <tr>
-    <td width="62%" align="center" valign="middle">
-      <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=Ritik-Nagpure&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true&card_width=450&card_height=195" alt="GitHub Streak" width="100%" />
-      <br />
-      <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Ritik-Nagpure&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github&card_width=450" alt="GitHub Stats" width="100%" />
-      <br />
-      <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Ritik-Nagpure&hide=HTML&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&card_width=450" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Skyline" width="100%" />
+</p>
+
+<br />
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Ritik-Nagpure&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true&card_width=450&card_height=195" alt="GitHub Streak" width="400" />
+  &nbsp;
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=Ritik-Nagpure&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github&card_width=450" alt="GitHub Stats" width="400" />
+  <br />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Ritik-Nagpure&hide=HTML&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&card_width=450" alt="Top Languages" width="400" />
+</p>
 
 <br /><br />
 
